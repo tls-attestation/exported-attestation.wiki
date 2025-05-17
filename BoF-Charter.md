@@ -1,4 +1,4 @@
-Background and Motivation
+# Background and Motivation
 
 Attestation ([RFC9334](https://datatracker.ietf.org/doc/rfc9334/)) enables an entity to produce evidence about itself for another party to evaluate its trustworthiness. This is widely used with various technologies like TPM 1.2, TPM 2.0, and proprietary cloud provider enclaves.
 
@@ -6,7 +6,7 @@ A standard method for secure communication into and from these environments woul
 
 Given that TLS is a natural underlying technology for secure application-to-application protocols, this group will focus on enabling securely attested applications to communicate using TLS. Extending the TLS protocol is explicitly out of scope.
 
-Goals
+# Goals
 
 This working group has a narrow focus: to produce a single document specifying a post-handshake exchange for TLS that provides attestation of one or both TLS endpoints.
 
@@ -19,11 +19,11 @@ The working group will not extend TLS or create new attestation technologies or 
 
 The Internet Draft [Remote Attestation with Exported Authenticators](https://datatracker.ietf.org/doc/draft-fossati-tls-exported-attestation/) will serve as the starting point.
 
-Dependencies and Liaisons
+# Dependencies and Liaisons
 
 * The working group will keep the TLS working group informed and engaged in its activities.
 * The RATS working group, as the IETF's main forum on attestation, will be kept informed of the work's progress.
 
-Program of Work
+# Program of Work
 
 TBD.
