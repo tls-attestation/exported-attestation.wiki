@@ -1,6 +1,6 @@
 Background and Motivation
 
-Attestation [[[RFC9334](https://datatracker.ietf.org/doc/rfc9334/)](https://datatracker.ietf.org/doc/rfc9334/)] enables an entity to produce evidence about itself for another party to evaluate its trustworthiness. This is widely used with various technologies like TPM 1.2, TPM 2.0, and proprietary cloud provider enclaves.
+Attestation ([RFC9334](https://datatracker.ietf.org/doc/rfc9334/)) enables an entity to produce evidence about itself for another party to evaluate its trustworthiness. This is widely used with various technologies like TPM 1.2, TPM 2.0, and proprietary cloud provider enclaves.
 
 A standard method for secure communication into and from these environments would foster the growth of the application ecosystem, independent of the specific attestation technology.
 
@@ -17,7 +17,7 @@ More specifically:
 
 The working group will not extend TLS or create new attestation technologies or cryptographic protocol mechanisms.
 
-The "Remote Attestation with Exported Authenticators" I-D will serve as the starting point.
+The Internet Draft [Remote Attestation with Exported Authenticators](https://datatracker.ietf.org/doc/draft-fossati-tls-exported-attestation/) will serve as the starting point.
 
 Dependencies and Liaisons
 
