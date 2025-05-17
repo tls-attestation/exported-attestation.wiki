@@ -8,7 +8,7 @@ Given that TLS is a natural underlying technology for secure application-to-appl
 
 # Goals
 
-This working group has a narrow focus: to produce a single document specifying a post-handshake exchange for TLS that provides Evidence of one or both TLS endpoints.
+This working group has a narrow focus: to produce a single document specifying a post-handshake exchange for TLS that provides attestation of one or both TLS endpoints.
 
 More specifically:
 * The protocol should be agnostic to remote attestation technologies.
