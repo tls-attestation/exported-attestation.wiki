@@ -1,6 +1,6 @@
 # Background and Motivation
 
-Remote attestation ([RFC9334](https://datatracker.ietf.org/doc/rfc9334/)) enables an entity to produce Evidence about itself for another party to evaluate its trustworthiness. This is widely used with various technologies like TPM 1.2, TPM 2.0, and proprietary cloud provider enclaves.
+Remote attestation ([RFC9334](https://datatracker.ietf.org/doc/rfc9334/)) enables an entity to produce Evidence about itself for another party to evaluate its trustworthiness. This is widely used with various technologies like TPM 1.2, TPM 2.0, and proprietary cloud provider trusted execution environments.
 
 A standard method for secure communication into and from these environments would foster the growth of the application ecosystem, independent of the specific remote attestation technology.
 
