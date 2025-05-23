@@ -25,7 +25,7 @@ The Internet Draft [Remote Attestation with Exported Authenticators](https://dat
 ## Required Details
 - Status: WG Forming
 - Responsible AD: Paul Wouters
-- BOF proponents: Thomas Fossati <thomas.fossati@linaro.org>, Ionuț Mihalcea <ionut.mihalcea@arm.com>, Yaron Sheffer <yaronf.ietf@gmail.com>, Hannes Tschofenig <hannes.tschofenig@h-brs.de>, Tirumaleswar Reddy <k.tirumaleswar_reddy@nokia.com>
+- BOF proponents: Thomas Fossati <thomas.fossati@linaro.org>, Ionuț Mihalcea <ionut.mihalcea@arm.com>, Yaron Sheffer <yaronf.ietf@gmail.com>, Hannes Tschofenig <hannes.tschofenig@h-brs.de>, Tirumaleswar Reddy <k.tirumaleswar_reddy@nokia.com>, Muhammad Usama Sardar <muhammad_usama.sardar@tu-dresden.de>
 - Number of people expected to attend: TBD
 - Length of session (1 or 2 hours): 2 hours
 - Conflicts (whole Areas and/or WGs)
