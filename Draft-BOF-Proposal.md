@@ -16,6 +16,8 @@ Such a mechanism would allow an entity to produce Evidence about itself for anot
 
 This effort will focus on leveraging TLS 1.3 as-is and will not extend the TLS protocol itself or create new remote attestation technologies.
 
+The scope of this effort is on IoT devices, confidential computing workloads and similar closed environments; Attestation of workloads on the open Internet is not in scope, and the proponents recognize the privacy concerns that would be associated with attestation on the Internet.
+
 The goal is to produce a single specification for this post-handshake attestation exchange.
 
 The Internet Draft [Remote Attestation with Exported Authenticators](https://datatracker.ietf.org/doc/draft-fossati-tls-exported-attestation/) will serve as the starting point for this work.
