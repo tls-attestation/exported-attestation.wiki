@@ -36,7 +36,7 @@ The Internet Draft [Remote Attestation with Exported Authenticators](https://dat
 ## Information for IAB/IESG
 To allow evaluation of your proposal, please include the following items:
 
-- Any protocols or practices that already exist in this space: RFC9334 (Remote Attestation Terminology), various remote attestation technologies (TPM 1.2, TPM 2.0, cloud provider TEEs). The draft-fossati-tls-exported-attestation Internet-Draft provides a starting point. Our earlier work draft-fossati-tls-attestation is an alternative approach that extends the base TLS handshake.
+- Any protocols or practices that already exist in this space: RFC9334 (Remote Attestation Terminology), various remote attestation technologies (TPM 1.2, TPM 2.0, cloud provider TEEs). The draft-fossati-tls-exported-attestation Internet-Draft provides a starting point.
 - Which (if any) modifications to existing protocols or practices are required: A new post-handshake TLS message exchange will be specified. Existing TLS 1.3 will be used as-is for the handshake and secure transport.
 - Which (if any) entirely new protocols or practices are required: Specification of the post-handshake TLS attestation exchange. Guidance on Evidence freshness and state management at the TLS and/or application level.
 - Open source projects (if any) implementing this work: TBD
