@@ -8,15 +8,11 @@ Remote attestation ([RFC9334](https://datatracker.ietf.org/doc/rfc9334/)) addres
 
 This provides a much stronger assurance of trustworthiness, helping to prevent attacks that might compromise a system even if its traditional credentials remain valid, and enables authorization policies based on richer security signals.
 
-To address this need for enhanced, verifiable trustworthiness, this BOF proposes to standardize a post-handshake exchange for TLS that enables the attestation of one or both TLS endpoints.
+To address this need for enhanced, verifiable trustworthiness, this WG will deliver a Standards Track solution based on a post-handshake exchange for TLS that enables the attestation of one or both TLS endpoints.
 
 Such a mechanism would allow an entity to produce Evidence about itself for another party to evaluate.
 
-A standard method for secure communication incorporating attestation into and from these environments using TLS would foster the growth of the application ecosystem, independent of the specific remote attestation technology.
-
 This effort will focus on leveraging TLS 1.3 as-is and will not extend the TLS protocol itself or create new remote attestation technologies.
-
-The goal is to produce a single specification for this post-handshake attestation exchange. The Internet Draft [Remote Attestation with Exported Authenticators](https://datatracker.ietf.org/doc/draft-fossati-tls-exported-attestation/) will serve as the starting point for this work.
 
 # Goals
 
