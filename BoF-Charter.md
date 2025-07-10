@@ -12,7 +12,7 @@ To address this need for enhanced, verifiable trustworthiness, this WG will deli
 
 Such a mechanism would allow an entity to produce Evidence about itself for another party to evaluate.
 
-This effort will focus on leveraging TLS 1.3 as-is and will not extend the TLS protocol itself or create new remote attestation technologies.
+This effort will focus on leveraging TLS 1.3 handshake protocol as-is and will not extend the TLS protocol itself or create new remote attestation technologies.
 
 # Goals
 
@@ -20,7 +20,7 @@ This working group has a narrow focus: to produce a single document specifying a
 
 More specifically:
 * The protocol should be agnostic to remote attestation technologies.
-* TLS 1.3 should be used as-is, leveraging its existing deployment and security guarantees, including formal validation.
+* TLS 1.3 handshake protocol should be used as-is, leveraging its existing deployment and security guarantees, including formal validation.
 * The document should address Evidence freshness and state management at the TLS and/or application level.
 
 The working group will not extend TLS or create new remote attestation technologies or cryptographic protocol mechanisms.
