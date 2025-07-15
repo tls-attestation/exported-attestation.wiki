@@ -10,9 +10,9 @@ This provides a much stronger assurance of trustworthiness, helping to prevent a
 
 To address this need for enhanced, verifiable trustworthiness, this WG will deliver a Standards Track solution based on a post-handshake exchange for TLS that enables the attestation of one or both TLS endpoints.
 
-Such a mechanism would allow an entity to produce Evidence about itself for another party to evaluate.
+Such a mechanism would allow an entity to produce (fresh) Evidence or an Attestation Result about itself for another party to evaluate.
 
-This effort will focus on leveraging TLS 1.3 handshake protocol as-is and will not extend the TLS protocol itself or create new remote attestation technologies.
+This effort will focus on leveraging the (D)TLS handshake protocol as-is. It will also leverage the existing RATS toolbox to ensure interoperability with existing and future attestation technologies.
 
 # Goals
 
@@ -21,7 +21,7 @@ This working group has a narrow focus: to produce a single document specifying a
 More specifically:
 * The protocol should be agnostic to remote attestation technologies.
 * TLS 1.3 handshake protocol should be used as-is, leveraging its existing deployment and security guarantees, including formal validation.
-* The document should address Evidence freshness and state management at the TLS and/or application level.
+* The protocol may specify negotiation mechanisms within the initial TLS handshake.
 
 The working group will not extend TLS or create new remote attestation technologies or cryptographic protocol mechanisms.
 
