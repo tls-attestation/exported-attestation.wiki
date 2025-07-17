@@ -24,12 +24,15 @@ More specifically:
 
 The working group will not extend TLS or create new remote attestation technologies or cryptographic protocol mechanisms.
 
+The working group will engage with the research community on the formal analysis of the protocol artefacts in parallel with the specification work.
+
 The Internet Draft [Remote Attestation with Exported Authenticators](https://datatracker.ietf.org/doc/draft-fossati-tls-exported-attestation/) will serve as the starting point.
 
 # Dependencies and Liaisons
 
-* The working group will keep the TLS working group informed and engaged in its activities.
-* The RATS working group, as the IETF's main forum on remote attestation, will be kept informed of the work's progress.
+The working group will keep the TLS and RATS working groups informed of its activities by presenting updates at their meetings and requesting reviews.
+
+Regarding the formal analysis aspects, the working group will keep the UFM research group informed and engaged.
 
 # Program of Work
 
