@@ -32,7 +32,7 @@ The Internet Draft [Remote Attestation with Exported Authenticators](https://dat
 
 The working group will keep the TLS and RATS working groups informed of its activities by presenting updates at their meetings and requesting reviews.
 
-Regarding the formal analysis aspects, the working group will keep the UFM research group informed and engaged.
+Regarding the formal analysis aspects, the working group will similarly engage with the UFM research group.
 
 # Program of Work
 
