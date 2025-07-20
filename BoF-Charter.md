@@ -26,7 +26,7 @@ The working group will not extend TLS or create new remote attestation technolog
 
 The working group will engage with the research community on the formal analysis of the protocol artefacts in parallel with the specification work.
 
-The Internet Draft [Remote Attestation with Exported Authenticators](https://datatracker.ietf.org/doc/draft-fossati-tls-exported-attestation/) will serve as the starting point. In a nutshell, the draft proposes to use [Exported Authenticators (RFC9261)](https://datatracker.ietf.org/doc/rfc9261/) as the post-handshake mechanism and [Conceptual Message Wrapper (CMW)](https://datatracker.ietf.org/doc/draft-ietf-rats-msg-wrap/) as the format for the attestation credential. 
+We propose to use [Exported Authenticators (RFC9261)](https://datatracker.ietf.org/doc/rfc9261/) as the post-handshake mechanism and [Conceptual Message Wrapper (CMW)](https://datatracker.ietf.org/doc/draft-ietf-rats-msg-wrap/) as the format for the attestation credential. 
 
 # Dependencies and Liaisons
 
